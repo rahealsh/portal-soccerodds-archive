@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>足球赔率 | 日常查询与对照指南</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif;
+      background: #f5f7fa;
+      color: #1e2a3a;
+      line-height: 1.7;
+    }
+
+    .hero {
+      background: linear-gradient(145deg, #0b1a2e 0%, #1a2f44 70%, #243b52 100%);
+      color: #f0f4fa;
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: linear-gradient(90deg, #3b82f6, #60a5fa, #3b82f6);
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      max-width: 640px;
+      margin: 0.8rem auto 0;
+      opacity: 0.85;
+      font-weight: 300;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    .section-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 2rem 2rem 2.2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 4px 14px rgba(0, 20, 40, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02);
+      border: 1px solid #eef2f6;
+    }
+
+    .section-card h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #0b1a2e;
+      margin-bottom: 0.8rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid #e6ecf3;
+    }
+
+    .section-card p {
+      margin-bottom: 1rem;
+    }
+
+    .section-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight-link {
+      color: #2563eb;
+      font-weight: 500;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.2);
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .highlight-link:hover {
+      color: #1e40af;
+      border-bottom-color: #1e40af;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1.2rem;
+      margin: 1.5rem 0 0.5rem;
+    }
+
+    .feature-item {
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 1.2rem 1rem;
+      border: 1px solid #e9edf3;
+    }
+
+    .feature-item h3 {
+      font-size: 1.1rem;
+      font-weight: 500;
+      margin-bottom: 0.4rem;
+      color: #1e2a3a;
+    }
+
+    .feature-item p {
+      font-size: 0.95rem;
+      color: #4b5a6e;
+      margin-bottom: 0;
+    }
+
+    .faq-mini {
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 1.2rem 1.5rem;
+      margin: 1.8rem 0 0.2rem;
+      border-left: 4px solid #3b82f6;
+    }
+
+    .faq-mini p {
+      font-size: 0.98rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .faq-mini p strong {
+      color: #0b1a2e;
+    }
+
+    .footnote {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #dce3ec;
+      font-size: 0.95rem;
+      color: #5b6b7e;
+    }
+
+    .footnote a {
+      color: #2563eb;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(37, 99, 235, 0.25);
+    }
+
+    .footnote a:hover {
+      color: #1e40af;
+      border-bottom-color: #1e40af;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 3.2rem 1rem 3rem;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .container {
+        padding: 1.8rem 1rem 3rem;
+      }
+
+      .section-card {
+        padding: 1.6rem 1.2rem;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 0.9rem;
+      }
+
+      .faq-mini {
+        padding: 1rem 1.2rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <h1>足球赔率 · 日常参照</h1>
+    <p>从快速查询到深度对照，一份整理好的赔率说明页</p>
+  </header>
+
+  <main class="container">
+
+    <div class="section-card">
+      <h2>为什么需要日常查询赔率</h2>
+      <p>
+        对于经常关注足球赛事的朋友来说，<strong>足球赔率</strong>不只是一种数字罗列，它反映了市场对比赛走势的基本判断。无论是赛前准备、临场观察，还是赛后复盘，一份结构清晰的赔率列表都能节省大量浏览时间。
+      </p>
+      <p>
+        日常查询的核心是便捷。你不需要在多个页面之间来回切换，也不必反复输入队伍名称。将常见联赛、热门对阵的赔率集中展示，可以帮助你更快地建立赛前印象，形成自己的比较基准。
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>对照阅读与延伸视角</h2>
+      <p>
+        只看一组赔率往往难以判断其合理程度。通过并排对比不同机构、不同时间点的数据，你能更容易察觉其中的异动或趋势。比如主胜赔率的连续下调、平局赔率的持续走高，这些细节在单独查看时容易被忽略。
+      </p>
+      <p>
+        延伸阅读则是在数字之外补充背景：伤病情况、球队近期状态、历史交锋心理等。把这些信息与赔率放在一起看，能让理解更加立体。你可以在 <a href="https://portal-soccerodds.com" class="highlight-link">足球赔率</a> 页面中找到这种结合了数据与信息的呈现方式，适合赛前做功课或赛后复盘时参考。
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2>使用场景与常见疑问</h2>
+      <p>
+        不同人使用赔率的方式不太一样：有人喜欢快速扫一眼主流公司的平均数值，有人习惯把几家的差异逐个对比，还有人更关注赔率在赛前几小时内的波动。这些场景都可以在同一个页面里得到满足，关键看页面是否对信息做了合理的分层与标注。
+      </p>
+
+      <div class="feature-grid">
+        <div class="feature-item">
+          <h3>快速浏览</h3>
+          <p>一眼看到主流赔率与变化箭头，省去逐个点击的麻烦</p>
+        </div>
+        <div class="feature-item">
+          <h3>差异对照</h3>
+          <p>多家机构并排显示，高低差异一目了然</p>
+        </div>
+        <div class="feature-item">
+          <h3>趋势延伸</h3>
+          <p>结合赛程、伤病等背景，辅助理解赔率变动</p>
+        </div>
+      </div>
+
+      <div class="faq-mini">
+        <p><strong>Q：</strong>页面上的赔率多久更新一次？</p>
+        <p><strong>A：</strong>通常与数据源同步，赛前时段更新较为频繁，建议以页面显示的时间标记为准。</p>
+        <p><strong>Q：</strong>为什么不同机构的赔率差异有时候很明显？</p>
+        <p><strong>A：</strong>各机构的模型、风控策略和用户投注分布不同，差异是正常现象，对照查看反而能提供更多视角。</p>
+      </div>
+    </div>
+
+    <div class="footnote">
+      <p>
+        如果你想直接查看整理好的各类联赛赔率与对比，可以随时使用 <a href="https://portal-soccerodds.com">足球赔率</a> 页面，它围绕日常查询和对照这两个需求做了专门整理。
+      </p>
+    </div>
+
+  </main>
+</body>
+</html>
